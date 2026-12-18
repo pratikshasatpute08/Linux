@@ -1,0 +1,6 @@
+services:
+  web:
+    image: ubuntu:24.04
+    command: sleep infinity
+    ports:
+      - "8080:80"
